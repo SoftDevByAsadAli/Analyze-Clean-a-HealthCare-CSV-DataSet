@@ -1,0 +1,66 @@
+PatientID,Name,Age,Gender,BloodPressure,Cholesterol,BMI,Diagnosis,Smoker,Visit_Date
+P001,Asad Ali,,M,104,245.2,31.6,Diabetes,No,7/29/2026
+P002,Muhammad Areeb,-79,Male,164,262.6,31.6,Asthma,No,4/25/2026
+P003,  Ayesha Siddiqui  ,28,Male,92,152.7,41.2,asthma,Yes,1/24/2026
+P004,Usman Tariq,34,Male,127,150.1,41.8,Asthma,Yes,5/22/2026
+P005,Hina Shahid,37,Female,165,,31.9,Hypertension,Yes,3/1/2026
+P006,Hina Shahid,53,M,148,202,17.2,Diabetes,Y,6/12/2026
+P007,  Kamran Butt  ,64,female,169,180.3,18.4,asthma,Yes,2/28/2026
+P008,Ahmed Malik,66,Female,140,199.7,41.6,hypertension,N,5/8/2026
+P009,Usman Tariq,7,M,140,238.4,27.7,obesity,no,5/30/2026
+P010,Imran Sheikh,22,Female,93,,40.5,DIABETES,N,4/19/2026
+P011,Faisal Hameed,18,female,98,152.1,,Diabetes,N,5/18/2026
+P012,Mariam Yousaf,6,Male,173,,22.3,Hypertension,Y,7/15/2026
+P013,Mariam Yousaf,64,Female,160,229.3,37.7,Heart Disease,Yes,6/3/2026
+P014,Mariam Yousaf,,Female,167,200.8,20.7,Diabetes,N,5/5/2026
+P015,Bilal Ahmed,8,M,91,205.3,21.4,Heart Disease,Y,4/19/2026
+P016,Hassan Raza,8,female,143,154.1,37.9,Heart Disease,no,1/31/2026
+P017,  Rabia Nawaz  ,48,Female,123,,26.3,diabetes,No,1/18/2026
+P018,  Zainab Iqbal  ,18,female,137,192.5,30.8,obesity,Y,5/2/2026
+P019,Fatima Noor,66,male,129,259.8,35.4,diabetes,N,6/17/2026
+P020,Omar Farooq,57,male,113,196.4,23.3,Asthma,No,3/13/2026
+P021,  Rabia Nawaz  ,45,male,118,254.3,17.9,Diabetes,No,2/12/2026
+P022,Sara Khan,75,M,98,250.4,21.2,heart disease,yes,4/19/2026
+P023,Sana Riaz,67,M,100,175.8,,Heart Disease,Yes,7/11/2026
+P024,Imran Sheikh,,M,124,252.7,31.8,Diabetes,Y,1/18/2026
+P025,  Waqas Ahmad  ,45,Female,117,,38.4,obesity,Y,5/14/2026
+P026,Omar Farooq,76,Female,101,193,17.7,heart disease,yes,7/12/2026
+P027,Waqas Ahmad,,male,151,192.3,35,asthma,Yes,3/4/2026
+P028,Mariam Yousaf,39,Male,154,199.8,41.3,Diabetes,No,3/9/2026
+P029,Usman Tariq,7,female,90,243.8,22.1,Hypertension,Y,5/6/2026
+P030,  Nida Aslam  ,18,female,,214.2,29.6,Hypertension,No,7/9/2026
+P031,Fatima Noor,19,male,179,153.3,18.8,diabetes,yes,5/30/2026
+P032,  Hina Shahid  ,67,Male,141,223.2,34.1,Diabetes,yes,7/19/2026
+P033,Bilal Ahmed,27,Female,104,248.2,21.9,Asthma,Yes,2/15/2026
+P034,Zainab Iqbal,36,female,160,187.7,20.2,diabetes,no,2/26/2026
+P035,Zainab Iqbal,70,Female,,231.2,23.7,Diabetes,yes,3/31/2026
+P036,Rabia Nawaz,10,F,117,254.5,20.9,DIABETES,Y,3/9/2026
+P037,Omar Farooq,-34,Male,151,220.1,37,obesity,No,3/7/2026
+P038,Rabia Nawaz,-66,Female,90,,21.9,asthma,Y,3/22/2026
+P039,Imran Sheikh,66,female,166,261.9,16.2,Heart Disease,No,2/19/2026
+P040,Ayesha Siddiqui,76,female,116,204.3,21.8,hypertension,no,5/29/2026
+P041,Hassan Raza,55,Female,133,181.7,20.4,Diabetes,yes,5/12/2026
+P042,  Zainab Iqbal  ,36,female,177,241.4,,hypertension,no,6/6/2026
+P043,Waqas Ahmad,66,Female,147,275.1,22.5,DIABETES,N,6/26/2026
+P044,Fatima Noor,-6,Male,92,189.1,23.4,heart disease,Yes,5/23/2026
+P045,Faisal Hameed,63,F,91,215.3,17.3,Heart Disease,no,5/21/2026
+P046,Faisal Hameed,5,female,108,238.5,29.8,Heart Disease,no,6/10/2026
+P047,Zainab Iqbal,36,female,159,181.5,33.5,DIABETES,No,4/9/2026
+P048,  Nida Aslam  ,79,F,145,180.9,34.9,Asthma,no,7/17/2026
+P049,Waqas Ahmad,28,Male,158,232.2,32.5,Asthma,no,5/18/2026
+P050,Zainab Iqbal,15,Female,105,258.6,,asthma,N,6/23/2026
+P051,Bilal Ahmed,63,Male,159,240.5,38.3,Diabetes,N,4/20/2026
+P052,  Kamran Butt  ,63,F,125,152.2,29.3,Asthma,yes,7/12/2026
+P053,Sana Riaz,23,Male,109,,32.8,hypertension,N,1/18/2026
+P054,Zainab Iqbal,56,Female,122,201.7,29.5,heart disease,N,1/30/2026
+P055,Hina Shahid,5,M,100,194.3,19,DIABETES,yes,1/28/2026
+P056,Kamran Butt,27,Male,120,264.1,22.7,hypertension,Yes,6/28/2026
+P057,Fatima Noor,20,Male,179,277.7,29.4,Heart Disease,N,3/29/2026
+P058,Nida Aslam,-6,F,90,162.1,39.3,Asthma,No,7/7/2026
+P059,Rabia Nawaz,41,Female,121,232.3,24.8,asthma,No,1/23/2026
+P060,Waqas Ahmad,23,Male,137,260.1,38.3,heart disease,No,4/1/2026
+P040,Ayesha Siddiqui,76,female,116,204.3,21.8,hypertension,no,5/29/2026
+P042,  Zainab Iqbal  ,36,female,177,241.4,,hypertension,no,6/6/2026
+P003,  Ayesha Siddiqui  ,28,Male,92,152.7,41.2,asthma,Yes,1/24/2026
+P049,Waqas Ahmad,28,Male,158,232.2,32.5,Asthma,no,5/18/2026
+P051,Bilal Ahmed,63,Male,159,240.5,38.3,Diabetes,N,4/20/2026
